@@ -1,0 +1,99 @@
+/* Travel journal: a kraft cover, dotted cream pages, brown and pine ink, a postmark-red stamp. */
+.journal-theme {
+  --journal-cover: #c9a57a;
+  --journal-fiber: #a8865d38;
+  --journal-page: #f7f0e1;
+  --journal-leaf: #fdf8ec;
+  --journal-ink: #38271b;
+  --journal-faded: #5f4a3a;
+  --journal-pencil: #7c6858;
+  --journal-accent: #a6322b;
+  --journal-pine: #2d5b45;
+  --journal-pine-wash: #e2ecdf;
+  --journal-selected: #f0e2c8;
+  --journal-note: #f5e6bf;
+  --journal-blush: #f6e4dc;
+  --journal-sage: #e5eddc;
+  --journal-ochre: #85570f;
+  --journal-ochre-wash: #f6e7bf;
+  --journal-alert: #93203d;
+  --journal-alert-wash: #f8e1e1;
+  --journal-rule: #b49c7e;
+  --journal-dot: #9c805f5c;
+  --journal-shadow: #4a301a2e;
+  --journal-band: #4b2f1e;
+  --journal-track: #eadcc4;
+  --journal-washi-1: #e6c66f;
+  --journal-washi-2: #a9c3a4;
+  --journal-washi-3: #9ebccd;
+  --journal-washi-4: #e7a990;
+  --journal-washi-5: #c4adcf;
+  --journal-system:
+    system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+  --journal-font: "journal-hand", "journal-brush", var(--journal-system);
+  --journal-digits:
+    ui-monospace, "Cascadia Mono", "SFMono-Regular", Consolas, monospace;
+  --journal-focus: 2px solid var(--journal-pine);
+  --journal-corner: 14px;
+  --journal-chip: 3px;
+  /* Washi tape: torn short ends cut as a shallow zigzag. */
+  --journal-tape-cut: polygon(
+    0 0,
+    100% 0,
+    97% 25%,
+    100% 50%,
+    97% 75%,
+    100% 100%,
+    0 100%,
+    3% 75%,
+    0 50%,
+    3% 25%
+  );
+  color-scheme: light;
+}
+.journal-theme[data-color-scheme="dark"] {
+  --journal-cover: #231a13;
+  --journal-fiber: #5a442f40;
+  --journal-page: #2f251d;
+  --journal-leaf: #3a2e24;
+  --journal-ink: #f3e8d6;
+  --journal-faded: #cdbca6;
+  --journal-pencil: #b9a690;
+  --journal-accent: #f29b6a;
+  --journal-pine: #b3c99a;
+  --journal-pine-wash: #353d2b;
+  --journal-selected: #4b3b2e;
+  --journal-note: #4f4128;
+  --journal-blush: #4a3330;
+  --journal-sage: #34402f;
+  --journal-ochre: #ebc57f;
+  --journal-ochre-wash: #4a3b22;
+  --journal-alert: #f5a8bb;
+  --journal-alert-wash: #4c2a31;
+  --journal-rule: #8f7a65;
+  --journal-dot: #cdb59a33;
+  --journal-shadow: #0b070466;
+  --journal-band: #120c08;
+  --journal-track: #514133;
+  --journal-washi-1: #6f5b21;
+  --journal-washi-2: #41604a;
+  --journal-washi-3: #3b5a6c;
+  --journal-washi-4: #7a4535;
+  --journal-washi-5: #5c496b;
+  color-scheme: dark;
+}
+.journal-theme[data-stamp-ink="pine"] {
+  --journal-accent: #2d5b45;
+}
+.journal-theme[data-stamp-ink="walnut"] {
+  --journal-accent: #6b4224;
+}
+.journal-theme[data-color-scheme="dark"][data-stamp-ink="pine"] {
+  --journal-accent: #b3c99a;
+}
+.journal-theme[data-color-scheme="dark"][data-stamp-ink="walnut"] {
+  --journal-accent: #e2bd96;
+}
+.journal-theme[data-handwriting="false"] {
+  --journal-font: var(--journal-system);
+}

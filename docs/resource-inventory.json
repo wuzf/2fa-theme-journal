@@ -1,0 +1,230 @@
+[
+  {
+    "path": "assets/fonts/journal-brush-01.woff2",
+    "size": 58244,
+    "sha256": "bd9e3db14211ecfdfa2fc17cad3f8b943bde81cbe0289c63157b2444330f6d32",
+    "source": "Subset of LongCang-Regular.ttf (Long Cang 2.001) from github.com/google/fonts ofl/longcang at main 5bb28733cec313b63fbd415b574b5ae35c8aa8b8 (TTF sha256 e5bf2c3f24ef2327c6f136d8f73e2f9dfdf44896fdbeb35a9515f44777bb91bc), made with pyftsubset 4.68.0"
+  },
+  {
+    "path": "assets/fonts/journal-brush-02.woff2",
+    "size": 82164,
+    "sha256": "b23e6c69740a17c4717b032f0fcb6c121f9bc19e09727d86db757c1d707648e6",
+    "source": "Subset of LongCang-Regular.ttf (Long Cang 2.001) from github.com/google/fonts ofl/longcang at main 5bb28733cec313b63fbd415b574b5ae35c8aa8b8 (TTF sha256 e5bf2c3f24ef2327c6f136d8f73e2f9dfdf44896fdbeb35a9515f44777bb91bc), made with pyftsubset 4.68.0"
+  },
+  {
+    "path": "assets/fonts/journal-brush-03.woff2",
+    "size": 72612,
+    "sha256": "7e9c2454338fa5e4b10d0a863d0a21d8de286cbce4176ec861fb4ffdeba84c8d",
+    "source": "Subset of LongCang-Regular.ttf (Long Cang 2.001) from github.com/google/fonts ofl/longcang at main 5bb28733cec313b63fbd415b574b5ae35c8aa8b8 (TTF sha256 e5bf2c3f24ef2327c6f136d8f73e2f9dfdf44896fdbeb35a9515f44777bb91bc), made with pyftsubset 4.68.0"
+  },
+  {
+    "path": "assets/fonts/journal-brush-04.woff2",
+    "size": 79372,
+    "sha256": "e487d18d6ab817960e85b8f5a509ea937f83a6af0069c25bada4092b28bbef8e",
+    "source": "Subset of LongCang-Regular.ttf (Long Cang 2.001) from github.com/google/fonts ofl/longcang at main 5bb28733cec313b63fbd415b574b5ae35c8aa8b8 (TTF sha256 e5bf2c3f24ef2327c6f136d8f73e2f9dfdf44896fdbeb35a9515f44777bb91bc), made with pyftsubset 4.68.0"
+  },
+  {
+    "path": "assets/fonts/journal-brush-05.woff2",
+    "size": 93656,
+    "sha256": "190284e81a16d49208e0f581796abac84290e6fe1a9d9e61dff977d1e090f821",
+    "source": "Subset of LongCang-Regular.ttf (Long Cang 2.001) from github.com/google/fonts ofl/longcang at main 5bb28733cec313b63fbd415b574b5ae35c8aa8b8 (TTF sha256 e5bf2c3f24ef2327c6f136d8f73e2f9dfdf44896fdbeb35a9515f44777bb91bc), made with pyftsubset 4.68.0"
+  },
+  {
+    "path": "assets/fonts/journal-brush-06.woff2",
+    "size": 92868,
+    "sha256": "d4afc063a97c3600392c6a0daea181ea92b8ea576905d413db0df9f853259085",
+    "source": "Subset of LongCang-Regular.ttf (Long Cang 2.001) from github.com/google/fonts ofl/longcang at main 5bb28733cec313b63fbd415b574b5ae35c8aa8b8 (TTF sha256 e5bf2c3f24ef2327c6f136d8f73e2f9dfdf44896fdbeb35a9515f44777bb91bc), made with pyftsubset 4.68.0"
+  },
+  {
+    "path": "assets/fonts/journal-brush-07.woff2",
+    "size": 84760,
+    "sha256": "ed91175710f57b645dcf58d84024a09b170d9a1d1e73e63584beb4c12fd2b802",
+    "source": "Subset of LongCang-Regular.ttf (Long Cang 2.001) from github.com/google/fonts ofl/longcang at main 5bb28733cec313b63fbd415b574b5ae35c8aa8b8 (TTF sha256 e5bf2c3f24ef2327c6f136d8f73e2f9dfdf44896fdbeb35a9515f44777bb91bc), made with pyftsubset 4.68.0"
+  },
+  {
+    "path": "assets/fonts/journal-brush-08.woff2",
+    "size": 85808,
+    "sha256": "e8065703f21e5f48ac3cfef195810b8a11dbdc9046b803e0993047b25ac3848e",
+    "source": "Subset of LongCang-Regular.ttf (Long Cang 2.001) from github.com/google/fonts ofl/longcang at main 5bb28733cec313b63fbd415b574b5ae35c8aa8b8 (TTF sha256 e5bf2c3f24ef2327c6f136d8f73e2f9dfdf44896fdbeb35a9515f44777bb91bc), made with pyftsubset 4.68.0"
+  },
+  {
+    "path": "assets/fonts/journal-brush-09.woff2",
+    "size": 91424,
+    "sha256": "b8e3c6fc0fb23db74db2110fb6cbea0195ddaf8c53850219c87dd1a4d6607df1",
+    "source": "Subset of LongCang-Regular.ttf (Long Cang 2.001) from github.com/google/fonts ofl/longcang at main 5bb28733cec313b63fbd415b574b5ae35c8aa8b8 (TTF sha256 e5bf2c3f24ef2327c6f136d8f73e2f9dfdf44896fdbeb35a9515f44777bb91bc), made with pyftsubset 4.68.0"
+  },
+  {
+    "path": "assets/fonts/journal-brush-10.woff2",
+    "size": 88472,
+    "sha256": "acd7ed3aed665d3abe717203576abdd7ab31f0bbba12d5762e469dcef4258405",
+    "source": "Subset of LongCang-Regular.ttf (Long Cang 2.001) from github.com/google/fonts ofl/longcang at main 5bb28733cec313b63fbd415b574b5ae35c8aa8b8 (TTF sha256 e5bf2c3f24ef2327c6f136d8f73e2f9dfdf44896fdbeb35a9515f44777bb91bc), made with pyftsubset 4.68.0"
+  },
+  {
+    "path": "assets/fonts/journal-brush-11.woff2",
+    "size": 101804,
+    "sha256": "eb732875aa80a32de09c3bb2f2aaa0ba0abe1f426ca653f97df6b5d3d1a163ea",
+    "source": "Subset of LongCang-Regular.ttf (Long Cang 2.001) from github.com/google/fonts ofl/longcang at main 5bb28733cec313b63fbd415b574b5ae35c8aa8b8 (TTF sha256 e5bf2c3f24ef2327c6f136d8f73e2f9dfdf44896fdbeb35a9515f44777bb91bc), made with pyftsubset 4.68.0"
+  },
+  {
+    "path": "assets/fonts/journal-brush-12.woff2",
+    "size": 86456,
+    "sha256": "54cae27c830d63f5b6cbcc763867eb7f4d35496bb88c90e1a5d1f7c9056535bb",
+    "source": "Subset of LongCang-Regular.ttf (Long Cang 2.001) from github.com/google/fonts ofl/longcang at main 5bb28733cec313b63fbd415b574b5ae35c8aa8b8 (TTF sha256 e5bf2c3f24ef2327c6f136d8f73e2f9dfdf44896fdbeb35a9515f44777bb91bc), made with pyftsubset 4.68.0"
+  },
+  {
+    "path": "assets/fonts/journal-brush-13.woff2",
+    "size": 102612,
+    "sha256": "8d82b29f23341a9f19ca39e6aaf63a395e6d9e1c0af4aebb1f41b03d5bb4297a",
+    "source": "Subset of LongCang-Regular.ttf (Long Cang 2.001) from github.com/google/fonts ofl/longcang at main 5bb28733cec313b63fbd415b574b5ae35c8aa8b8 (TTF sha256 e5bf2c3f24ef2327c6f136d8f73e2f9dfdf44896fdbeb35a9515f44777bb91bc), made with pyftsubset 4.68.0"
+  },
+  {
+    "path": "assets/fonts/journal-brush-14.woff2",
+    "size": 80048,
+    "sha256": "e0134f26e240ebea966c518d606290ab6216eed9f2d0e3aba58229147bf1e4c9",
+    "source": "Subset of LongCang-Regular.ttf (Long Cang 2.001) from github.com/google/fonts ofl/longcang at main 5bb28733cec313b63fbd415b574b5ae35c8aa8b8 (TTF sha256 e5bf2c3f24ef2327c6f136d8f73e2f9dfdf44896fdbeb35a9515f44777bb91bc), made with pyftsubset 4.68.0"
+  },
+  {
+    "path": "assets/fonts/journal-brush-15.woff2",
+    "size": 103124,
+    "sha256": "16908a3770eec908c84f94c26e9c63d713cda771713e85703722d45a293c2faf",
+    "source": "Subset of LongCang-Regular.ttf (Long Cang 2.001) from github.com/google/fonts ofl/longcang at main 5bb28733cec313b63fbd415b574b5ae35c8aa8b8 (TTF sha256 e5bf2c3f24ef2327c6f136d8f73e2f9dfdf44896fdbeb35a9515f44777bb91bc), made with pyftsubset 4.68.0"
+  },
+  {
+    "path": "assets/fonts/journal-brush-16.woff2",
+    "size": 96220,
+    "sha256": "2e90618d1614c3cb52729952e46a4207eacde7dbb6f3cae002079ac150cc801d",
+    "source": "Subset of LongCang-Regular.ttf (Long Cang 2.001) from github.com/google/fonts ofl/longcang at main 5bb28733cec313b63fbd415b574b5ae35c8aa8b8 (TTF sha256 e5bf2c3f24ef2327c6f136d8f73e2f9dfdf44896fdbeb35a9515f44777bb91bc), made with pyftsubset 4.68.0"
+  },
+  {
+    "path": "assets/fonts/journal-brush-17.woff2",
+    "size": 93396,
+    "sha256": "18658703b02a5c2e061c077291b4f21ae17fed70a212d31ba708d364999685fd",
+    "source": "Subset of LongCang-Regular.ttf (Long Cang 2.001) from github.com/google/fonts ofl/longcang at main 5bb28733cec313b63fbd415b574b5ae35c8aa8b8 (TTF sha256 e5bf2c3f24ef2327c6f136d8f73e2f9dfdf44896fdbeb35a9515f44777bb91bc), made with pyftsubset 4.68.0"
+  },
+  {
+    "path": "assets/fonts/journal-brush-18.woff2",
+    "size": 99644,
+    "sha256": "c4878e4ad461fa09486e68866e6c5b219a2cdd0553e764d965ca047b84a89e76",
+    "source": "Subset of LongCang-Regular.ttf (Long Cang 2.001) from github.com/google/fonts ofl/longcang at main 5bb28733cec313b63fbd415b574b5ae35c8aa8b8 (TTF sha256 e5bf2c3f24ef2327c6f136d8f73e2f9dfdf44896fdbeb35a9515f44777bb91bc), made with pyftsubset 4.68.0"
+  },
+  {
+    "path": "assets/fonts/journal-brush-19.woff2",
+    "size": 97640,
+    "sha256": "72da690807381a2311c929d20c9f817342a710f2d8455af5e883b63e075653c4",
+    "source": "Subset of LongCang-Regular.ttf (Long Cang 2.001) from github.com/google/fonts ofl/longcang at main 5bb28733cec313b63fbd415b574b5ae35c8aa8b8 (TTF sha256 e5bf2c3f24ef2327c6f136d8f73e2f9dfdf44896fdbeb35a9515f44777bb91bc), made with pyftsubset 4.68.0"
+  },
+  {
+    "path": "assets/fonts/journal-brush-20.woff2",
+    "size": 99472,
+    "sha256": "1c6ea484d0227c9caf87ebf3ec061e6dc8ae27956e2c107b5176f93e6acfa4e3",
+    "source": "Subset of LongCang-Regular.ttf (Long Cang 2.001) from github.com/google/fonts ofl/longcang at main 5bb28733cec313b63fbd415b574b5ae35c8aa8b8 (TTF sha256 e5bf2c3f24ef2327c6f136d8f73e2f9dfdf44896fdbeb35a9515f44777bb91bc), made with pyftsubset 4.68.0"
+  },
+  {
+    "path": "assets/fonts/journal-brush-21.woff2",
+    "size": 101884,
+    "sha256": "13a295517442f33dad5c927f06bccadb032d449bb39622fadbc00b65d8c2fdf2",
+    "source": "Subset of LongCang-Regular.ttf (Long Cang 2.001) from github.com/google/fonts ofl/longcang at main 5bb28733cec313b63fbd415b574b5ae35c8aa8b8 (TTF sha256 e5bf2c3f24ef2327c6f136d8f73e2f9dfdf44896fdbeb35a9515f44777bb91bc), made with pyftsubset 4.68.0"
+  },
+  {
+    "path": "assets/fonts/journal-brush-22.woff2",
+    "size": 94800,
+    "sha256": "1034b068955fa840a91a3577b4525e5fd315ae31fcae75aafd9ce20e35d14d27",
+    "source": "Subset of LongCang-Regular.ttf (Long Cang 2.001) from github.com/google/fonts ofl/longcang at main 5bb28733cec313b63fbd415b574b5ae35c8aa8b8 (TTF sha256 e5bf2c3f24ef2327c6f136d8f73e2f9dfdf44896fdbeb35a9515f44777bb91bc), made with pyftsubset 4.68.0"
+  },
+  {
+    "path": "assets/fonts/journal-brush-23.woff2",
+    "size": 89896,
+    "sha256": "002edfc8cec84ab04644801aba3d385572c2708f695321e2072e5218f11b919e",
+    "source": "Subset of LongCang-Regular.ttf (Long Cang 2.001) from github.com/google/fonts ofl/longcang at main 5bb28733cec313b63fbd415b574b5ae35c8aa8b8 (TTF sha256 e5bf2c3f24ef2327c6f136d8f73e2f9dfdf44896fdbeb35a9515f44777bb91bc), made with pyftsubset 4.68.0"
+  },
+  {
+    "path": "assets/fonts/journal-brush-24.woff2",
+    "size": 108128,
+    "sha256": "047ed66e302b70b4c3275901d87d8c73a700f87606a417e5087396947d810539",
+    "source": "Subset of LongCang-Regular.ttf (Long Cang 2.001) from github.com/google/fonts ofl/longcang at main 5bb28733cec313b63fbd415b574b5ae35c8aa8b8 (TTF sha256 e5bf2c3f24ef2327c6f136d8f73e2f9dfdf44896fdbeb35a9515f44777bb91bc), made with pyftsubset 4.68.0"
+  },
+  {
+    "path": "assets/fonts/journal-brush-25.woff2",
+    "size": 105072,
+    "sha256": "6c5d20125e4671c020e071f51672a3874e481b988d0bcf225cc636c976bec12b",
+    "source": "Subset of LongCang-Regular.ttf (Long Cang 2.001) from github.com/google/fonts ofl/longcang at main 5bb28733cec313b63fbd415b574b5ae35c8aa8b8 (TTF sha256 e5bf2c3f24ef2327c6f136d8f73e2f9dfdf44896fdbeb35a9515f44777bb91bc), made with pyftsubset 4.68.0"
+  },
+  {
+    "path": "assets/fonts/journal-brush-26.woff2",
+    "size": 93052,
+    "sha256": "033c5e268c7ee5d6205fb46531991ca630d9d8d3a2cbde1e68db8b73e61772d5",
+    "source": "Subset of LongCang-Regular.ttf (Long Cang 2.001) from github.com/google/fonts ofl/longcang at main 5bb28733cec313b63fbd415b574b5ae35c8aa8b8 (TTF sha256 e5bf2c3f24ef2327c6f136d8f73e2f9dfdf44896fdbeb35a9515f44777bb91bc), made with pyftsubset 4.68.0"
+  },
+  {
+    "path": "assets/fonts/journal-brush-27.woff2",
+    "size": 100840,
+    "sha256": "71a4a98c14d26e47244f0c641b0f0a4299404d9f3f02cc0346c4230990ebc070",
+    "source": "Subset of LongCang-Regular.ttf (Long Cang 2.001) from github.com/google/fonts ofl/longcang at main 5bb28733cec313b63fbd415b574b5ae35c8aa8b8 (TTF sha256 e5bf2c3f24ef2327c6f136d8f73e2f9dfdf44896fdbeb35a9515f44777bb91bc), made with pyftsubset 4.68.0"
+  },
+  {
+    "path": "assets/fonts/journal-brush-28.woff2",
+    "size": 103664,
+    "sha256": "1ba60b7efceedc432e0b852bb384fae124148f43bc26252a567655d07952ea2d",
+    "source": "Subset of LongCang-Regular.ttf (Long Cang 2.001) from github.com/google/fonts ofl/longcang at main 5bb28733cec313b63fbd415b574b5ae35c8aa8b8 (TTF sha256 e5bf2c3f24ef2327c6f136d8f73e2f9dfdf44896fdbeb35a9515f44777bb91bc), made with pyftsubset 4.68.0"
+  },
+  {
+    "path": "assets/fonts/journal-brush-29.woff2",
+    "size": 102780,
+    "sha256": "036d01ba9abd30d662da9740273b8e6a87703a1b33876103d4b220571a424a88",
+    "source": "Subset of LongCang-Regular.ttf (Long Cang 2.001) from github.com/google/fonts ofl/longcang at main 5bb28733cec313b63fbd415b574b5ae35c8aa8b8 (TTF sha256 e5bf2c3f24ef2327c6f136d8f73e2f9dfdf44896fdbeb35a9515f44777bb91bc), made with pyftsubset 4.68.0"
+  },
+  {
+    "path": "assets/fonts/journal-brush-30.woff2",
+    "size": 97692,
+    "sha256": "28440c8c3717c9efc61b8562cb67f77adf0f93c3a125895d06e09a7aa62b5ecd",
+    "source": "Subset of LongCang-Regular.ttf (Long Cang 2.001) from github.com/google/fonts ofl/longcang at main 5bb28733cec313b63fbd415b574b5ae35c8aa8b8 (TTF sha256 e5bf2c3f24ef2327c6f136d8f73e2f9dfdf44896fdbeb35a9515f44777bb91bc), made with pyftsubset 4.68.0"
+  },
+  {
+    "path": "assets/fonts/journal-brush-31.woff2",
+    "size": 108912,
+    "sha256": "95af97b2eab158d64d4154db1d23861816475911e0053993c1185d2666e1f26a",
+    "source": "Subset of LongCang-Regular.ttf (Long Cang 2.001) from github.com/google/fonts ofl/longcang at main 5bb28733cec313b63fbd415b574b5ae35c8aa8b8 (TTF sha256 e5bf2c3f24ef2327c6f136d8f73e2f9dfdf44896fdbeb35a9515f44777bb91bc), made with pyftsubset 4.68.0"
+  },
+  {
+    "path": "assets/fonts/journal-brush-32.woff2",
+    "size": 109388,
+    "sha256": "f72fbeb7e4557a72bd27148034a3ca26e4672f0c06dbbcb4f73b17c41fa4c8ff",
+    "source": "Subset of LongCang-Regular.ttf (Long Cang 2.001) from github.com/google/fonts ofl/longcang at main 5bb28733cec313b63fbd415b574b5ae35c8aa8b8 (TTF sha256 e5bf2c3f24ef2327c6f136d8f73e2f9dfdf44896fdbeb35a9515f44777bb91bc), made with pyftsubset 4.68.0"
+  },
+  {
+    "path": "assets/fonts/journal-brush-core.woff2",
+    "size": 76476,
+    "sha256": "99f94dea4c832fef4cc9a6fa2982d9344da577e65deae9e1de1ac06ae5c6b0df",
+    "source": "Subset of LongCang-Regular.ttf (Long Cang 2.001) from github.com/google/fonts ofl/longcang at main 5bb28733cec313b63fbd415b574b5ae35c8aa8b8 (TTF sha256 e5bf2c3f24ef2327c6f136d8f73e2f9dfdf44896fdbeb35a9515f44777bb91bc), made with pyftsubset 4.68.0"
+  },
+  {
+    "path": "assets/fonts/journal-hand-latin-ext.woff2",
+    "size": 20112,
+    "sha256": "c16846bad9501534b8402172c18f87e927146c4e63af2942f1fa8ad8ba7e6e70",
+    "source": "Unmodified files/patrick-hand-latin-ext-400-normal.woff2 from npm @fontsource/patrick-hand 5.3.0 (Patrick Hand 1.003)"
+  },
+  {
+    "path": "assets/fonts/journal-hand-latin.woff2",
+    "size": 23944,
+    "sha256": "ac5bc9033b2572bf84d39f7150c1634e37ed16e8dbee632d6d0bceac0bbf0199",
+    "source": "Unmodified files/patrick-hand-latin-400-normal.woff2 from npm @fontsource/patrick-hand 5.3.0 (Patrick Hand 1.003)"
+  },
+  {
+    "path": "assets/fonts/journal-hand-vietnamese.woff2",
+    "size": 11572,
+    "sha256": "7813e19e2d80efee8ace1de69517c99a0eb3059917336c4c8fccddbd8c838a9e",
+    "source": "Unmodified files/patrick-hand-vietnamese-400-normal.woff2 from npm @fontsource/patrick-hand 5.3.0 (Patrick Hand 1.003)"
+  },
+  {
+    "path": "licenses/Pixel-adapter-MIT.txt",
+    "size": 1079,
+    "sha256": "f2adb7a339ecb2ffdff1ab37f17a6adbfd7b389a5054db2bfab85c77116e16bb",
+    "source": "MIT notice for the SDK view behavior, i18n base, development shell, tests and build tools adapted from the 2FA Pixel theme"
+  },
+  {
+    "path": "licenses/fonts-OFL.txt",
+    "size": 7477,
+    "sha256": "d8009d10380c2db23cda4ff45e0ea05cfc41570b1ea0050812cf8a64ba3a39b2",
+    "source": "Font list, copyright notices, modifications and SIL OFL 1.1"
+  }
+]

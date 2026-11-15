@@ -1,0 +1,1230 @@
+/* Journal spread: a dotted index page on the left, account entries on the right. */
+
+/* Cover: a postmark beside the brand, Manage on a strip of washi tape. */
+.journal-theme .journal-topbar {
+  /* The top bar stays in view while the accounts scroll; above open card menus. */
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  padding: 0 6px 4px;
+  background: var(--journal-cover);
+}
+.journal-theme .journal-topbar-inner {
+  align-items: center;
+  gap: 16px;
+}
+.journal-theme .journal-brand {
+  flex: 0 1 auto;
+}
+.journal-theme .journal-brand-mark {
+  display: grid;
+  place-items: center;
+  flex: 0 0 46px;
+  width: 46px;
+  height: 46px;
+  border: 2px solid var(--journal-accent);
+  border-radius: 50%;
+  background: var(--journal-leaf);
+  box-shadow:
+    0 0 0 3px var(--journal-leaf),
+    0 0 0 4px var(--journal-accent);
+  color: var(--journal-accent);
+  font-size: 24px;
+  transform: rotate(-12deg);
+}
+.journal-theme .journal-topbar-actions {
+  gap: 14px;
+}
+.journal-theme .journal-topbar-actions .journal-button {
+  --journal-tape: var(--journal-washi-1);
+  isolation: isolate;
+  min-height: 48px;
+  padding: 8px 26px;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: var(--journal-ink);
+  font-size: 19px;
+}
+.journal-theme .journal-topbar-actions .journal-button.is-primary {
+  --journal-tape: var(--journal-washi-4);
+}
+.journal-theme .journal-topbar-actions .journal-button::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: repeating-linear-gradient(
+    135deg,
+    var(--journal-tape) 0 7px,
+    color-mix(in srgb, var(--journal-tape) 72%, var(--journal-leaf)) 7px 14px
+  );
+  clip-path: var(--journal-tape-cut);
+  transform: rotate(-1.2deg);
+}
+.journal-theme .journal-topbar-actions .journal-button:focus-visible {
+  background: transparent;
+}
+@media (hover: hover) {
+  .journal-theme .journal-topbar-actions .journal-button:not(:disabled):hover {
+    background: transparent;
+  }
+}
+@media (hover: none) {
+  .journal-theme .journal-topbar-actions .journal-button:not(:disabled):active {
+    background: transparent;
+  }
+}
+.journal-theme .journal-topbar-actions .journal-button:focus-visible::before {
+  transform: none;
+}
+@media (hover: hover) {
+  .journal-theme
+    .journal-topbar-actions
+    .journal-button:not(:disabled):hover::before {
+    transform: none;
+  }
+}
+@media (hover: none) {
+  .journal-theme
+    .journal-topbar-actions
+    .journal-button:not(:disabled):active::before {
+    transform: none;
+  }
+}
+
+/* Status slips above the spread. */
+.journal-theme .journal-workspace {
+  position: relative;
+}
+.journal-theme .journal-states,
+.journal-theme .journal-operation-region,
+.journal-theme .journal-queue-region {
+  position: relative;
+  z-index: 2;
+  margin: 0 0 12px;
+}
+.journal-theme .journal-states {
+  justify-content: flex-end;
+  padding: 14px 6px 0;
+}
+.journal-theme .journal-state {
+  border: 1px solid var(--journal-ochre);
+  border-radius: var(--journal-chip);
+  background: var(--journal-ochre-wash);
+  font: 14px/1.4 var(--journal-system);
+}
+.journal-theme .journal-state.journal-button {
+  min-height: 44px;
+}
+.journal-theme .journal-operation-region,
+.journal-theme .journal-queue-region {
+  padding: 12px 18px 14px;
+  border: 1px solid var(--journal-rule);
+  border-top: 4px solid var(--journal-ochre);
+  border-radius: 4px 4px 10px 10px;
+  background: var(--journal-leaf);
+  box-shadow: 0 10px 22px -14px var(--journal-shadow);
+}
+
+/* The open journal, held shut by an elastic band on the right. */
+.journal-theme .journal-account-page,
+.journal-theme .journal-subpage {
+  position: relative;
+  margin-top: 14px;
+  border-radius: 6px var(--journal-corner) var(--journal-corner) 6px;
+  background: var(--journal-page);
+  box-shadow:
+    0 0 0 1px var(--journal-rule),
+    5px 5px 0 -1px var(--journal-leaf),
+    5px 5px 0 0 var(--journal-rule),
+    0 24px 36px -18px var(--journal-shadow);
+}
+.journal-theme .journal-account-page {
+  display: grid;
+  grid-template-columns: minmax(270px, 340px) minmax(0, 1fr);
+}
+.journal-theme .journal-account-page::after {
+  content: "";
+  position: absolute;
+  z-index: 3;
+  top: -7px;
+  bottom: -7px;
+  right: 16px;
+  width: 9px;
+  border-radius: 4px;
+  background: var(--journal-band);
+  pointer-events: none;
+}
+.journal-theme .journal-page {
+  position: relative;
+  min-width: 0;
+}
+.journal-theme .journal-page-index,
+.journal-theme .journal-page-entries {
+  background-image: radial-gradient(
+    circle,
+    var(--journal-dot) 1.1px,
+    transparent 1.6px
+  );
+  background-size: 20px 20px;
+  background-position: 10px 10px;
+}
+.journal-theme .journal-page-index {
+  padding: 34px 30px 40px 42px;
+  border-right: 1px solid var(--journal-rule);
+  border-radius: 6px 0 0 6px;
+}
+.journal-theme .journal-page-entries {
+  padding: 34px 48px 40px 52px;
+  background-color: var(--journal-leaf);
+  border-radius: 0 var(--journal-corner) var(--journal-corner) 0;
+  box-shadow: inset 16px 0 18px -16px var(--journal-shadow);
+}
+.journal-theme[data-page-ruling="blank"] .journal-page-index,
+.journal-theme[data-page-ruling="blank"] .journal-page-entries {
+  background-image: none;
+}
+
+/* Left page: title, tallies, search line, washi index. */
+.journal-theme .journal-section-heading {
+  display: grid;
+  gap: 4px;
+  padding-bottom: 16px;
+  border-bottom: 3px double var(--journal-rule);
+}
+.journal-theme .journal-section-heading > .journal-section-title {
+  position: static;
+  width: auto;
+  height: auto;
+  margin: 0;
+  overflow: visible;
+  clip: auto;
+  clip-path: none;
+  white-space: normal;
+  font-size: 40px;
+  line-height: 1.05;
+}
+.journal-theme .journal-section-description {
+  color: var(--journal-pine);
+  font-size: 18px;
+}
+.journal-theme .journal-overview {
+  display: block;
+}
+.journal-theme .journal-tallies {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 22px;
+}
+.journal-theme .journal-tally {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+.journal-theme .journal-overview-caption {
+  display: none;
+}
+.journal-theme .journal-tally > p:not(.journal-overview-caption) {
+  color: var(--journal-faded);
+  font-size: 16px;
+}
+.journal-theme .journal-overview-count {
+  order: -1;
+  color: var(--journal-accent);
+  font-size: 30px;
+  font-weight: 400;
+  line-height: 1.1;
+}
+.journal-theme .journal-toolbar {
+  display: grid;
+  gap: 10px;
+  padding: 18px 0 8px;
+}
+.journal-theme .journal-search {
+  position: relative;
+  gap: 4px;
+  border-bottom: 2px dotted var(--journal-rule);
+}
+.journal-theme .journal-search::before {
+  content: "⌕";
+  color: var(--journal-faded);
+  font: 22px/1 var(--journal-system);
+  flex: 0 0 auto;
+}
+.journal-theme .journal-search:focus-within {
+  box-shadow: 0 2px 0 var(--journal-accent);
+}
+.journal-theme .journal-search input {
+  padding: 8px 4px;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  font-size: 20px;
+}
+.journal-theme .journal-search input:focus-visible {
+  outline: 0;
+}
+.journal-theme .journal-search .journal-button {
+  border-color: transparent;
+  background: transparent;
+}
+/* Index tabs are the service selector; the select stays as a stable form hook. */
+.journal-theme .journal-services {
+  display: none;
+}
+.journal-theme .journal-options-summary {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: fit-content;
+  list-style: none;
+  font-size: 17px;
+}
+.journal-theme .journal-options-summary::-webkit-details-marker {
+  display: none;
+}
+.journal-theme .journal-options-summary::before {
+  content: "☰";
+  font-family: var(--journal-system);
+}
+/* A square box, so the turned chevron stays inside the summary. */
+.journal-theme .journal-options-summary::after {
+  content: "›";
+  width: 1em;
+  height: 1em;
+  font-family: var(--journal-system);
+  line-height: 1;
+  text-align: center;
+  overflow: hidden;
+  transform: rotate(90deg);
+}
+.journal-theme .journal-view-options[open] > .journal-options-summary::after {
+  transform: rotate(-90deg);
+}
+.journal-theme .journal-toolbar-fields {
+  display: grid;
+  gap: 10px;
+  margin-top: 4px;
+  padding: 14px;
+  border: 1px solid var(--journal-rule);
+  border-radius: 10px;
+  background: var(--journal-leaf);
+  box-shadow: 0 12px 24px -16px var(--journal-shadow);
+}
+.journal-theme .journal-view-options:not([open]) > .journal-toolbar-fields {
+  display: none;
+}
+.journal-theme .journal-select-field {
+  font-size: 15px;
+}
+.journal-theme .journal-index {
+  margin-top: 18px;
+}
+.journal-theme .journal-index-title {
+  margin-bottom: 8px;
+  color: var(--journal-faded);
+  font-size: 16px;
+  font-weight: 400;
+  letter-spacing: 0.04em;
+}
+.journal-theme .journal-index-list {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 4px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.journal-theme .journal-index-tab {
+  --journal-tab: var(--journal-rule);
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  min-height: 44px;
+  padding: 6px 8px 6px 14px;
+  border: 0;
+  border-bottom: 1px dotted var(--journal-rule);
+  background: transparent;
+  text-align: left;
+  cursor: pointer;
+  font-size: 19px;
+}
+.journal-theme .journal-index-tab[data-tone="1"] {
+  --journal-tab: var(--journal-washi-1);
+}
+.journal-theme .journal-index-tab[data-tone="2"] {
+  --journal-tab: var(--journal-washi-2);
+}
+.journal-theme .journal-index-tab[data-tone="3"] {
+  --journal-tab: var(--journal-washi-3);
+}
+.journal-theme .journal-index-tab[data-tone="4"] {
+  --journal-tab: var(--journal-washi-4);
+}
+.journal-theme .journal-index-tab[data-tone="5"] {
+  --journal-tab: var(--journal-washi-5);
+}
+/* A short strip of washi tape folded over the page edge. */
+.journal-theme .journal-index-tab::before {
+  content: "";
+  position: absolute;
+  left: -58px;
+  top: 9px;
+  bottom: 9px;
+  width: 26px;
+  background: var(--journal-tab);
+  clip-path: var(--journal-tape-cut);
+  opacity: 0.9;
+  transition:
+    width 0.12s linear,
+    left 0.12s linear;
+}
+.journal-theme .journal-index-tab > span {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.journal-theme .journal-index-tab > small {
+  flex: 0 0 auto;
+  color: var(--journal-faded);
+  font: 13px/1 var(--journal-digits);
+}
+@media (hover: hover) {
+  .journal-theme .journal-index-tab:not(:disabled):hover {
+    color: var(--journal-accent);
+  }
+}
+@media (hover: none) {
+  .journal-theme .journal-index-tab:not(:disabled):active {
+    color: var(--journal-accent);
+  }
+}
+.journal-theme .journal-index-tab[aria-pressed="true"] {
+  color: var(--journal-ink);
+  /* Highlighter stroke across the lower half of the line. */
+  background: linear-gradient(
+    transparent 52%,
+    color-mix(in srgb, var(--journal-tab) 62%, transparent) 52% 90%,
+    transparent 90%
+  );
+}
+/* "All services" has no washi tint: the rule colour would read as a line
+   struck through the label, so it takes the heading highlighter instead. */
+.journal-theme .journal-index-tab[data-tone="0"][aria-pressed="true"] {
+  background: linear-gradient(
+    transparent 52%,
+    var(--journal-note) 52% 90%,
+    transparent 90%
+  );
+}
+.journal-theme .journal-index-tab[aria-pressed="true"]::before {
+  left: -68px;
+  width: 38px;
+  opacity: 1;
+}
+
+/* Right page: account entries. */
+.journal-theme .journal-group + .journal-group {
+  margin-top: 30px;
+}
+.journal-theme .journal-group-title {
+  width: fit-content;
+  margin: 0 0 12px;
+  padding: 0 6px;
+  color: var(--journal-pine);
+  font-size: 24px;
+  background: linear-gradient(
+    transparent 58%,
+    var(--journal-note) 58% 94%,
+    transparent 94%
+  );
+}
+/* Service headings carry the band on the text, so a wrapped name keeps it
+   on every line. */
+.journal-theme .journal-group-title:has(> .journal-group-label) {
+  width: auto;
+  padding: 0;
+  background: none;
+}
+.journal-theme .journal-group-label {
+  padding: 0 6px;
+  background: linear-gradient(
+    transparent 58%,
+    var(--journal-note) 58% 94%,
+    transparent 94%
+  );
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+.journal-theme .journal-account-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 34px;
+}
+.journal-theme .journal-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-areas:
+    "head head"
+    "codes clock";
+  align-items: center;
+  column-gap: 16px;
+  padding: 16px 4px 18px;
+  border-bottom: 2px dotted var(--journal-rule);
+}
+.journal-theme .journal-card-header {
+  grid-area: head;
+  align-items: center;
+  margin-bottom: 10px;
+}
+.journal-theme .journal-service-mark {
+  flex: 0 0 34px;
+  height: 34px;
+  border: 1.5px dashed var(--journal-pine);
+  border-radius: var(--journal-chip);
+  font-size: 19px;
+}
+.journal-theme .journal-account-name {
+  font-size: 25px;
+}
+.journal-theme .journal-account-address {
+  margin-top: 1px;
+}
+.journal-theme .journal-codes {
+  grid-area: codes;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 18px;
+}
+.journal-theme .journal-otp-label {
+  flex: 0 0 100%;
+}
+.journal-theme .journal-otp-label:not(:has(.journal-badge)) {
+  display: contents;
+}
+.journal-theme .journal-badge {
+  padding: 1px 8px;
+  border: 1px solid var(--journal-ochre);
+  border-radius: 999px;
+  color: var(--journal-ochre);
+  font: 11px/1.4 var(--journal-system);
+  letter-spacing: 0.05em;
+}
+/* The current code sits in a date stamp: a rounded frame with an inner ring. */
+.journal-theme .journal-copy-code {
+  position: relative;
+  isolation: isolate;
+  min-height: 56px;
+  padding: 4px 16px;
+  gap: 12px;
+  color: var(--journal-accent);
+}
+.journal-theme .journal-copy-code::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  border: 2px solid var(--journal-accent);
+  border-radius: 10px;
+  box-shadow:
+    inset 0 0 0 3px var(--journal-leaf),
+    inset 0 0 0 4px var(--journal-accent);
+  opacity: 0.85;
+  transform: rotate(0.7deg);
+}
+@media (hover: hover) {
+  .journal-theme .journal-copy-code:not(:disabled):hover::before {
+    background: color-mix(in srgb, var(--journal-accent) 8%, transparent);
+  }
+}
+@media (hover: none) {
+  .journal-theme .journal-copy-code:not(:disabled):active::before {
+    background: color-mix(in srgb, var(--journal-accent) 8%, transparent);
+  }
+}
+.journal-theme .journal-copy-code:disabled::before {
+  border-style: dashed;
+  opacity: 0.45;
+}
+.journal-theme .journal-otp-value {
+  color: var(--journal-accent);
+  font-weight: 600;
+  letter-spacing: 0.05em;
+}
+.journal-theme .journal-otp-value[data-digits="8"] {
+  font-size: 25px;
+  letter-spacing: 0;
+}
+.journal-theme .journal-copy-symbol {
+  opacity: 0.7;
+}
+/* The next code is a pencilled aside. */
+.journal-theme .journal-otp-next {
+  flex-wrap: nowrap;
+  padding: 4px 6px;
+  color: var(--journal-pencil);
+  font-size: 17px;
+}
+.journal-theme .journal-otp-next > span:first-child::after {
+  content: " ›";
+}
+.journal-theme .journal-next-value {
+  letter-spacing: 0.08em;
+  border-bottom: 1px dashed var(--journal-pencil);
+}
+@media (hover: hover) {
+  .journal-theme .journal-otp-next:not(:disabled):hover {
+    color: var(--journal-accent);
+  }
+}
+@media (hover: none) {
+  .journal-theme .journal-otp-next:not(:disabled):active {
+    color: var(--journal-accent);
+  }
+}
+/* Remaining time as a roll of tape: a ring that empties around a paper core. */
+.journal-theme .journal-expiry {
+  grid-area: clock;
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: center;
+  gap: 2px;
+  min-width: 56px;
+}
+.journal-theme .journal-expiry-label {
+  display: grid;
+  justify-items: center;
+  line-height: 1.1;
+  font-size: 13px;
+}
+.journal-theme .journal-expiry-label > span {
+  color: var(--journal-faded);
+  font: 11px/1.3 var(--journal-system);
+}
+.journal-theme .journal-expiry-label strong {
+  color: var(--journal-pine);
+  font-size: 17px;
+  font-variant-numeric: tabular-nums;
+}
+.journal-theme .journal-progress {
+  position: relative;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--journal-track);
+  overflow: hidden;
+}
+.journal-theme .journal-progress-fill {
+  position: absolute;
+  inset: 0;
+  display: block;
+  border-radius: 50%;
+  background: conic-gradient(
+    var(--journal-pine) var(--journal-progress, 0%),
+    transparent 0
+  );
+}
+.journal-theme .journal-progress::after {
+  content: "";
+  position: absolute;
+  inset: 8px;
+  border: 1px dashed var(--journal-rule);
+  border-radius: 50%;
+  background: var(--journal-leaf);
+}
+.journal-theme .journal-expiry[data-expiring="true"] .journal-progress-fill {
+  background: conic-gradient(
+    var(--journal-ochre) var(--journal-progress, 0%),
+    transparent 0
+  );
+}
+.journal-theme .journal-expiry[data-expiring="true"] strong {
+  color: var(--journal-ochre);
+}
+.journal-theme .journal-card[data-type="HOTP"] .journal-expiry-label strong {
+  font-family: var(--journal-digits);
+}
+
+.journal-theme .journal-empty-state {
+  margin: 12px 0;
+  padding: 42px 24px;
+}
+.journal-theme .journal-empty-state h3 {
+  font-size: 30px;
+  font-weight: 400;
+}
+
+/* Manage and preferences: a single journal page. */
+.journal-theme .journal-subpage {
+  padding: 30px 48px 40px;
+  background-color: var(--journal-leaf);
+}
+.journal-theme .journal-subpage > .journal-section-title {
+  display: block;
+  margin: 18px 0 20px;
+  font-size: 36px;
+}
+/* Manage is the contents page: numbered chapters, entries on dotted leaders. */
+.journal-theme .journal-management {
+  max-width: 640px;
+}
+.journal-theme .journal-management-group {
+  position: relative;
+  border-bottom: 2px dotted var(--journal-rule);
+}
+.journal-theme .journal-management-group > summary {
+  display: flex;
+  align-items: center;
+  min-height: 52px;
+  padding: 8px 4px 8px 18px;
+  cursor: pointer;
+  list-style: none;
+  font-size: 23px;
+}
+.journal-theme .journal-management-group > summary::-webkit-details-marker {
+  display: none;
+}
+.journal-theme .journal-management-group > summary::before {
+  content: "";
+  position: absolute;
+  left: -48px;
+  top: 14px;
+  width: 30px;
+  height: 24px;
+  background: var(--journal-washi-1);
+  clip-path: var(--journal-tape-cut);
+}
+.journal-theme .journal-management-group:nth-child(2) > summary::before {
+  background: var(--journal-washi-2);
+}
+.journal-theme .journal-management-group:nth-child(3) > summary::before {
+  background: var(--journal-washi-3);
+}
+.journal-theme .journal-management-group:nth-child(4) > summary::before {
+  background: var(--journal-washi-4);
+}
+.journal-theme .journal-management-group > summary::after {
+  content: "▸";
+  margin-left: auto;
+  font-family: var(--journal-system);
+  color: var(--journal-faded);
+}
+.journal-theme .journal-management-group[open] > summary::after {
+  content: "▾";
+}
+.journal-theme .journal-chapter-number {
+  flex: none;
+  margin-right: 0.3em;
+  color: var(--journal-accent);
+}
+.journal-theme:lang(zh) .journal-chapter-number {
+  margin-right: 0;
+}
+.journal-theme .journal-chapter-title {
+  min-width: 0;
+  padding-right: 12px;
+}
+.journal-theme .journal-management-list {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 2px;
+  padding: 0 0 14px 18px;
+}
+.journal-theme
+  .journal-management-group:not([open])
+  > .journal-management-list {
+  display: none;
+}
+.journal-theme .journal-management-list > .journal-button {
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  column-gap: 0;
+  padding: 8px 10px;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  text-align: left;
+}
+/* The dotted leader runs from the entry to its arrow, like a page number. */
+.journal-theme .journal-management-list > .journal-button::after {
+  content: "";
+  order: 1;
+  flex: 1 1 24px;
+  align-self: flex-end;
+  margin: 0 8px 0.4em;
+  border-bottom: 2px dotted var(--journal-rule);
+}
+.journal-theme .journal-management-list > .journal-button::before {
+  content: "→";
+  order: 2;
+  font-family: var(--journal-system);
+  color: var(--journal-faded);
+}
+.journal-theme .journal-management-list > .journal-button > small {
+  order: 3;
+}
+.journal-theme .journal-management-list > .journal-button:disabled::before {
+  visibility: hidden;
+}
+@media (hover: hover) {
+  .journal-theme
+    .journal-management-list
+    > .journal-button:not(:disabled):hover {
+    background: var(--journal-selected);
+  }
+}
+@media (hover: none) {
+  .journal-theme
+    .journal-management-list
+    > .journal-button:not(:disabled):active {
+    background: var(--journal-selected);
+  }
+}
+.journal-theme .journal-runtime-status {
+  grid-column: 1 / -1;
+  font: 13px/1.4 var(--journal-system);
+}
+.journal-theme .journal-legacy-preferences {
+  max-width: 560px;
+  padding-top: 12px;
+}
+.journal-theme .journal-footer {
+  margin-top: 26px;
+  padding: 0 8px;
+  color: var(--journal-ink);
+  font-size: 13px;
+}
+/* Links on the kraft cover keep the ink colour for contrast. */
+.journal-theme .journal-footer a {
+  color: inherit;
+}
+/* The 2FA version and project links run on their own line: the version is
+   stamped in a dashed box and a newer release is a strip of washi tape. */
+.journal-theme .journal-footer-about {
+  display: flex;
+  flex: 1 1 100%;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px 16px;
+}
+.journal-theme .journal-footer-version {
+  padding: 0 6px;
+  border: 1px dashed currentColor;
+  border-radius: var(--journal-chip);
+  font-family: var(--journal-digits);
+  font-variant-numeric: tabular-nums;
+}
+.journal-theme .journal-footer .journal-footer-update {
+  position: relative;
+  z-index: 0;
+  padding: 1px 12px;
+  text-decoration: none;
+}
+.journal-theme .journal-footer-update::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: repeating-linear-gradient(
+    135deg,
+    var(--journal-washi-1) 0 7px,
+    color-mix(in srgb, var(--journal-washi-1) 72%, var(--journal-leaf)) 7px 14px
+  );
+  clip-path: var(--journal-tape-cut);
+  transform: rotate(-1.2deg);
+}
+.journal-theme .journal-footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+}
+/* A phone sets the links in two even columns under the version, so none is
+   left alone on a line; hidden links take no cell. */
+@media (max-width: 600px) {
+  .journal-theme .journal-footer-links {
+    display: grid;
+    flex: 1 1 100%;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    justify-items: start;
+  }
+}
+.journal-theme button.journal-footer-link {
+  padding: 0;
+  border: 0;
+  background: none;
+  text-align: left;
+  text-decoration: underline;
+  cursor: pointer;
+}
+@media (hover: hover) {
+  .journal-theme .journal-footer-link:hover {
+    text-decoration-style: wavy;
+  }
+  .journal-theme .journal-footer .journal-footer-update:hover {
+    text-decoration: underline;
+  }
+}
+@media (hover: none) {
+  .journal-theme .journal-footer-link:active {
+    text-decoration-style: wavy;
+  }
+  .journal-theme .journal-footer .journal-footer-update:active {
+    text-decoration: underline;
+  }
+}
+/* The notice opens as a plain ruled page below the footer. */
+.journal-theme .journal-license-panel {
+  margin-top: 14px;
+  padding: 12px 16px 16px;
+  border: 1px solid var(--journal-rule);
+  border-radius: 4px;
+  background: var(--journal-leaf);
+  color: var(--journal-ink);
+  box-shadow: 0 10px 22px -14px var(--journal-shadow);
+}
+.journal-theme .journal-license-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+.journal-theme .journal-license-title {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 400;
+}
+.journal-theme .journal-license-text {
+  max-height: 50vh;
+  margin: 0;
+  overflow: auto;
+  font: 12px / 1.5 var(--journal-digits);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.journal-theme :where(summary, h2[tabindex="-1"]):focus-visible {
+  outline: var(--journal-focus);
+  outline-offset: 3px;
+}
+
+/* Settings with visible effects. */
+.journal-theme[data-density="compact"] .journal-card {
+  padding: 8px 4px 10px;
+}
+.journal-theme[data-density="compact"] .journal-card-header {
+  margin-bottom: 4px;
+}
+.journal-theme[data-density="compact"] .journal-copy-code {
+  min-height: 48px;
+}
+.journal-theme[data-paper-decorations="false"] .journal-index-tab::before,
+.journal-theme[data-paper-decorations="false"]
+  .journal-management-group
+  > summary::before,
+.journal-theme[data-paper-decorations="false"] .journal-account-page::after {
+  display: none;
+}
+.journal-theme[data-paper-decorations="false"]
+  .journal-topbar-actions
+  .journal-button::before,
+.journal-theme[data-paper-decorations="false"] .journal-copy-code::before,
+.journal-theme[data-paper-decorations="false"] .journal-brand-mark {
+  transform: none;
+}
+.journal-theme[data-paper-decorations="false"] .journal-account-page,
+.journal-theme[data-paper-decorations="false"] .journal-subpage {
+  box-shadow:
+    0 0 0 1px var(--journal-rule),
+    0 10px 24px -14px var(--journal-shadow);
+}
+.journal-theme[data-handwriting="false"] {
+  font-size: 15px;
+}
+.journal-theme[data-handwriting="false"] .journal-account-name {
+  font-size: 19px;
+}
+.journal-theme[data-handwriting="false"]
+  .journal-section-heading
+  > .journal-section-title {
+  font-size: 30px;
+}
+.journal-theme[data-handwriting="false"] .journal-index-tab,
+.journal-theme[data-handwriting="false"] .journal-search input,
+.journal-theme[data-handwriting="false"] .journal-select-field select {
+  font-size: 15px;
+}
+.journal-theme[data-reduced-motion="true"] *,
+.journal-theme[data-reduced-motion="true"] *::before,
+.journal-theme[data-reduced-motion="true"] *::after {
+  transition: none !important;
+  animation: none !important;
+}
+
+/* Narrow desks: one page; the washi index moves to the top edge. */
+@media (max-width: 1279px) {
+  .journal-theme .journal-account-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 1023px) {
+  .journal-theme {
+    padding: 14px 16px 24px;
+  }
+  .journal-theme .journal-account-page {
+    display: block;
+    margin-top: 58px;
+    background: var(--journal-leaf);
+  }
+  .journal-theme .journal-account-page::after {
+    display: none;
+  }
+  .journal-theme .journal-page-index {
+    padding: 22px 24px 4px 28px;
+    border-right: 0;
+    background: none;
+  }
+  .journal-theme .journal-page-entries {
+    padding: 8px 24px 30px 28px;
+    border-radius: 0 0 var(--journal-corner) 6px;
+    box-shadow: none;
+  }
+  .journal-theme .journal-section-heading {
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: baseline;
+    column-gap: 16px;
+    padding-bottom: 12px;
+  }
+  .journal-theme .journal-section-heading > .journal-overview {
+    grid-column: 1 / -1;
+  }
+  .journal-theme .journal-section-heading > .journal-section-title {
+    font-size: 32px;
+  }
+  .journal-theme .journal-toolbar {
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: start;
+  }
+  .journal-theme .journal-view-options {
+    position: relative;
+  }
+  .journal-theme .journal-toolbar-fields {
+    position: absolute;
+    right: 0;
+    top: 100%;
+    z-index: 40;
+    width: min(320px, calc(100vw - 48px));
+  }
+  .journal-theme .journal-index {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: -52px;
+    margin: 0;
+  }
+  .journal-theme .journal-index-title {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  .journal-theme .journal-index-list {
+    display: flex;
+    gap: 6px;
+    padding: 0 12px;
+    overflow-x: scroll;
+    scrollbar-width: none;
+  }
+  .journal-theme .journal-index-list > li {
+    flex: 0 0 auto;
+  }
+  .journal-theme .journal-index-tab {
+    width: auto;
+    max-width: 210px;
+    min-height: 46px;
+    margin-top: 6px;
+    padding: 6px 14px;
+    border: 0;
+    border-radius: 7px 7px 0 0;
+    background: var(--journal-tab);
+    color: var(--journal-ink);
+    font-size: 17px;
+  }
+  .journal-theme .journal-index-tab::before {
+    display: none;
+  }
+  .journal-theme .journal-index-tab > small {
+    color: inherit;
+    opacity: 0.8;
+  }
+  .journal-theme .journal-index-tab[aria-pressed="true"] {
+    min-height: 52px;
+    margin-top: 0;
+    border-top: 4px solid var(--journal-tab);
+    background: var(--journal-leaf);
+  }
+}
+@media (max-width: 720px) {
+  .journal-theme {
+    padding: 10px 8px 20px;
+  }
+  .journal-theme .journal-topbar-inner {
+    gap: 8px;
+  }
+  .journal-theme .journal-brand-name {
+    font-size: 24px;
+  }
+  .journal-theme .journal-brand-mark {
+    display: none;
+  }
+  .journal-theme .journal-topbar-actions {
+    flex-wrap: nowrap;
+    gap: 8px;
+  }
+  .journal-theme .journal-topbar-actions .journal-button {
+    min-height: 46px;
+    padding: 8px 16px;
+    font-size: 16px;
+  }
+  .journal-theme .journal-page-index {
+    padding: 18px 14px 2px 18px;
+  }
+  .journal-theme .journal-page-entries {
+    padding: 6px 12px 24px 18px;
+  }
+  .journal-theme .journal-subpage {
+    padding: 18px 14px 26px 34px;
+  }
+  .journal-theme .journal-management-group > summary::before {
+    left: -30px;
+    width: 18px;
+  }
+  .journal-theme .journal-card {
+    padding: 10px 2px 12px;
+    column-gap: 10px;
+  }
+  .journal-theme .journal-account-name {
+    font-size: 22px;
+  }
+  .journal-theme .journal-codes {
+    gap: 2px 10px;
+  }
+  .journal-theme .journal-otp-label {
+    margin-bottom: 4px;
+  }
+  .journal-theme .journal-copy-code {
+    min-height: 48px;
+    padding: 4px 12px;
+  }
+  .journal-theme .journal-otp-value {
+    font-size: 27px;
+  }
+  .journal-theme .journal-group-title {
+    margin-bottom: 4px;
+    font-size: 20px;
+  }
+  /* Phones: tighter entries so more accounts fit on one screen. */
+  .journal-theme .journal-group + .journal-group {
+    margin-top: 12px;
+  }
+  .journal-theme .journal-card-header {
+    margin-bottom: 6px;
+  }
+}
+@media (max-width: 380px) {
+  .journal-theme .journal-otp-value[data-digits="8"] {
+    font-size: 21px;
+  }
+  .journal-theme .journal-topbar-actions .journal-button {
+    padding-inline: 12px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .journal-theme *,
+  .journal-theme *::before,
+  .journal-theme *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+@media (forced-colors: active) {
+  .journal-theme,
+  .journal-theme .journal-page,
+  .journal-theme .journal-subpage {
+    background: Canvas;
+    color: CanvasText;
+  }
+  .journal-theme .journal-card {
+    border-bottom: 1px solid CanvasText;
+  }
+  .journal-theme .journal-button,
+  .journal-theme .journal-index-tab,
+  .journal-theme .journal-menu-popover {
+    border: 1px solid ButtonText;
+  }
+  .journal-theme .journal-index-tab[aria-pressed="true"] {
+    outline: 2px solid Highlight;
+  }
+  .journal-theme .journal-progress-fill {
+    background: Highlight;
+  }
+  .journal-theme .journal-copy-code:disabled {
+    color: GrayText;
+  }
+}
+
+/* Wide desks: grouped entries flow down two dotted columns of the right page. */
+@media (min-width: 1280px) {
+  .journal-theme .journal-groups:has(> .journal-group + .journal-group) {
+    columns: 2;
+    column-gap: 44px;
+    column-rule: 2px dotted var(--journal-rule);
+  }
+  .journal-theme
+    .journal-groups:has(> .journal-group + .journal-group)
+    > .journal-group {
+    break-inside: avoid;
+    margin: 0 0 26px;
+  }
+  .journal-theme
+    .journal-groups:has(> .journal-group + .journal-group)
+    .journal-account-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* Copying presses the card, like the built-in view. The card copies from anywhere but
+   its menu and other controls (copyFromCard), so those do not press it. */
+.journal-theme
+  .journal-card:active:not(
+    :has(
+      .journal-account-menu :active,
+      :is(
+        a,
+        input,
+        select,
+        textarea,
+        label,
+        button:not([data-action="copy"], [data-action="next"])
+      ):active
+    )
+  ) {
+  /* Rows have almost no side padding: the tint spreads past the text instead. */
+  background: var(--journal-selected);
+  box-shadow: 0 0 0 8px var(--journal-selected);
+  outline: var(--journal-focus);
+  outline-offset: 11px;
+}
+
+/* The browser's tap highlight is a square over rounded controls; pressing
+   shows the control's own hover look instead (@media (hover: none) twins). */
+.journal-theme {
+  -webkit-tap-highlight-color: transparent;
+}
