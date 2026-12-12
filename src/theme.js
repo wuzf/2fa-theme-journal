@@ -134,6 +134,10 @@ export function mount({ root, sdk, appearance = {}, signal }) {
   search.setAttribute("data-bwignore", "true");
   search.dataset.setting = "query";
   const clear = button("×", "clear", "journal-button is-icon");
+  clear.hidden = true;
+  function syncSearchClear() {
+    clear.hidden = !search.value;
+  }
   searchForm.append(search, clear);
   const modes = labelSelect("mode");
   const sorting = labelSelect("sort");
@@ -1281,6 +1285,7 @@ export function mount({ root, sdk, appearance = {}, signal }) {
     clear.setAttribute("aria-label", t("searchClearAriaLabel", "Clear search"));
     if (document.activeElement !== search)
       search.value = snapshot.library.view.query;
+    syncSearchClear();
     modes.title.textContent = t("viewModeLabel", "View");
     viewSummary.textContent = local("view");
     options(
@@ -1526,6 +1531,7 @@ export function mount({ root, sdk, appearance = {}, signal }) {
     else if (action === "clear") {
       clearNotice();
       search.value = "";
+      syncSearchClear();
       sdk.view.setQuery("");
       sdk.view.setServiceFilter(null);
       search.focus();
@@ -1555,11 +1561,16 @@ export function mount({ root, sdk, appearance = {}, signal }) {
     event.preventDefault();
   }
   function onInput(event) {
-    if (event.target === search && !event.isComposing)
-      sdk.view.setQuery(search.value);
+    if (event.target === search) {
+      syncSearchClear();
+      if (!event.isComposing) sdk.view.setQuery(search.value);
+    }
   }
   function onCompositionEnd(event) {
-    if (event.target === search) sdk.view.setQuery(search.value);
+    if (event.target === search) {
+      syncSearchClear();
+      sdk.view.setQuery(search.value);
+    }
   }
   function onChange(event) {
     const key = event.target.dataset.setting,

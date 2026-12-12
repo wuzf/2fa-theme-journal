@@ -72,6 +72,8 @@ test("search belongs to a dedicated non-login form and Enter never submits navig
 test("IME search and the single clear action keep filtering and focus behavior", (t) => {
   const h = fixture(t);
   const search = h.root.querySelector('input[type="search"]');
+  const clear = h.root.querySelector('[data-action="clear"]');
+  assert.equal(clear.hidden, true);
   const service = h.root.querySelector('[data-setting="service"]');
   const selected = h.mock.sdk.getSnapshot().library.view.services[0].groupId;
   service.value = selected;
@@ -94,10 +96,10 @@ test("IME search and the single clear action keep filtering and focus behavior",
   );
   assert.equal(h.mock.calls.at(-1).method, "view.setQuery");
   assert.deepEqual(h.mock.calls.at(-1).value, { query: "Goo" });
-  const clear = h.root.querySelector('[data-action="clear"]');
   assert.equal(clear.hidden, false);
   clear.focus();
   clear.click();
+  assert.equal(clear.hidden, true);
   assert.deepEqual(
     h.mock.calls.slice(-2).map((call) => [call.method, call.value]),
     [

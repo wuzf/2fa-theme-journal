@@ -4,7 +4,7 @@ export const theme = {
   sdkApiVersion: 1,
   id: "journal-for-2fa",
   name: "Journal",
-  version: "1.0.0",
+  version: "1.0.1",
   author: "2FA Theme Contributors",
   description:
     "A travel-journal authenticator: kraft cover, dotted pages, washi tape and a postmark stamp around every code.",

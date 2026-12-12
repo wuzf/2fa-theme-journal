@@ -1,6 +1,6 @@
 {
   "name": "2fa-theme-journal",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "type": "module",
   "description": "A handwritten scrapbook frontend for the 2FA theme SDK",
